@@ -4,7 +4,7 @@ Customizing Active Admin Pro is as easy as setting a couple [SASS](http://sass-l
 
 Here are the SASS variables and default values available for customizing the look of Active Admin Pro:
 
-```scss
+```sass
 $primary-color: $blue-grey;
 $accent-color: $blue;
 ```
