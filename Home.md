@@ -1,1 +1,1 @@
-Welcome to the activeadmin_pro wiki!
+[Installation](https://github.com/codelation/activeadmin_pro/wiki/Installation)
