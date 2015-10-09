@@ -2,5 +2,5 @@ Active Admin Pro is a private GitHub repository, so there's a little more setup 
 
 **How to install:**
 
-- [Development](https://github.com/codelation/activeadmin_pro/wiki/Development-Install)
-- [Production](https://github.com/codelation/activeadmin_pro/wiki/Production-Install)
+- [Development](https://github.com/codelation/activeadmin_pro/wiki/Installation:-Development)
+- [Production](https://github.com/codelation/activeadmin_pro/wiki/Installation:-Production)
