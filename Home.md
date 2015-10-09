@@ -9,4 +9,4 @@ Active Admin Pro is a private GitHub repository, so there's a little more setup 
 
 Customizing Active Admin Pro is as easy as setting a couple [Sass](http://sass-lang.com) variables. You can obviously customize it further, but the basics are easy to customize.
 
-- [Customization Instructions](https://github.com/codelation/activeadmin_pro/wiki/3.-Customizing-Active-Admin-Pro)
+- [Customization Instructions](https://github.com/codelation/activeadmin_pro/wiki/3.-Customization)
