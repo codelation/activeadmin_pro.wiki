@@ -16,4 +16,7 @@ bundle install
 
 Customizing Active Admin Pro is as easy as setting a couple [Sass](http://sass-lang.com) variables. You can obviously customize it further, but the basics are easy to customize.
 
-- [Customization Instructions](https://github.com/codelation/activeadmin_pro/wiki/3.-Customizing)
+```sass
+$primary-color: $blue-grey;
+$accent-color: $blue;
+```
